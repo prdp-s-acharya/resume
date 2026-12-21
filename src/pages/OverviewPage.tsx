@@ -124,7 +124,7 @@ export function OverviewPage({
             onClick={() => onNavigate('experience')}
             className="inline-flex items-center gap-1.5 font-mono text-[12px] text-light-primary dark:text-dark-primary hover:underline underline-offset-4 whitespace-nowrap shrink-0 cursor-pointer"
           >
-            <span>View all case studies</span>
+            <span>View all case studies & experience</span>
             <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
           </button>
         </div>
@@ -164,7 +164,7 @@ export function OverviewPage({
                   {role.technologies.slice(0, 3).join(' · ')}
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-[13px] font-medium text-light-primary dark:text-dark-primary">
-                  <span>Read case study</span>
+                  <span>Read case study & experience</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform duration-150 group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
               </div>

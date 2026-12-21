@@ -73,8 +73,8 @@ export const PROFILE = {
   email: 'pradeepachar12@gmail.com',
   phone: '+91 9535646568',
   phoneHref: 'tel:+919535646568',
-  linkedInUrl: 'https://linkedin.com',
-  gitHubUrl: 'https://github.com',
+  linkedInUrl: 'https://www.linkedin.com/in/pradeep-acharya-b7560114b/',
+  gitHubUrl: 'https://github.com/prdp-s-acharya',
   availabilitySummary:
     'Open to senior backend software engineering roles focused on .NET, distributed systems, and AWS cloud architecture.',
   education: {
