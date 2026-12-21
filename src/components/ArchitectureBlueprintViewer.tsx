@@ -125,6 +125,54 @@ export function ArchitectureBlueprintViewer({
     };
   };
 
+  const getEdgeGeometry = (
+    fromId: string,
+    toId: string,
+    route?: 'elbow-up'
+  ) => {
+    const from = blueprint.nodes.find((n) => n.id === fromId);
+    const to = blueprint.nodes.find((n) => n.id === toId);
+    if (!from || !to) return null;
+
+    const fromCx = from.x + from.width / 2;
+    const fromCy = from.y + from.height / 2;
+    const toCx = to.x + to.width / 2;
+    const toCy = to.y + to.height / 2;
+
+    if (route === 'elbow-up') {
+      const startX = fromCx > toCx ? from.x : from.x + from.width;
+      const startY = from.y + from.height / 2;
+      const endX = toCx;
+      const endY = to.y + to.height;
+      return {
+        d: `M ${startX} ${startY} L ${endX} ${startY} L ${endX} ${endY}`,
+        lx: (startX + endX) / 2,
+        ly: startY - 12,
+      };
+    }
+
+    if (Math.abs(fromCx - toCx) < 40) {
+      const startY = fromCy > toCy ? from.y : from.y + from.height;
+      const endY = fromCy > toCy ? to.y + to.height : to.y;
+      return {
+        d: `M ${fromCx} ${startY} L ${toCx} ${endY}`,
+        lx: fromCx,
+        ly: (startY + endY) / 2,
+      };
+    }
+
+    const startX = fromCx < toCx ? from.x + from.width : from.x;
+    const endX = fromCx < toCx ? to.x : to.x + to.width;
+    const startY = from.y + from.height / 2;
+    const endY = to.y + to.height / 2;
+
+    return {
+      d: `M ${startX} ${startY} L ${endX} ${endY}`,
+      lx: (startX + endX) / 2,
+      ly: (startY + endY) / 2 - 8,
+    };
+  };
+
   return (
     <section
       aria-labelledby="architecture-blueprints-heading"
@@ -229,21 +277,20 @@ export function ArchitectureBlueprintViewer({
               />
 
               {blueprint.edges.map((edge) => {
-                const coords = getEdgeCoords(edge.from, edge.to);
+                const coords = getEdgeGeometry(edge.from, edge.to, edge.route);
                 if (!coords) return null;
                 return (
                   <g key={`${edge.from}-${edge.to}`}>
-                    <line
-                      x1={coords.x1}
-                      y1={coords.y1}
-                      x2={coords.x2}
-                      y2={coords.y2}
+                    <path
+                      d={coords.d}
+                      fill="none"
                       stroke={palette.edge}
                       strokeWidth="1.5"
+                      strokeLinejoin="round"
                       markerEnd={`url(#arch-arrow-${blueprint.id})`}
                     />
                     {edge.label && (() => {
-                      const labelWidth = Math.max(62, edge.label.length * 6.6 + 12);
+                      const labelWidth = Math.max(44, edge.label.length * 6.6 + 12);
                       return (
                         <g>
                           <rect

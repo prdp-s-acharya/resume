@@ -54,6 +54,7 @@ export interface ArchitectureEdge {
   from: string;
   to: string;
   label?: string;
+  route?: 'elbow-up';
 }
 
 export interface ArchitectureBlueprint {
@@ -356,79 +357,80 @@ export const ARCHITECTURE_BLUEPRINTS: ArchitectureBlueprint[] = [
     company: 'LTIMindtree',
     project: 'GA Incentives Platform',
     summary:
-      'Event-driven AWS microservices backend serving 120+ countries, re-engineered from minute-based polling to cron triggers for a 95% reduction in Lambda invocations.',
+      'Reporting and scheduling workflow connecting global tax calculation outputs across 120+ countries to a Reporting Service, Design & Schedule Report flow, and cron-based report generation backed by tuned SQL queries.',
     nodes: [
       {
-        id: 'cron',
-        title: 'Scheduled Cron Triggers',
-        layer: 'Orchestration',
-        x: 32,
-        y: 96,
-        width: 174,
-        height: 84,
-        tone: 'secondary',
-        detail:
-          'Replaced continuous minute-based polling with targeted cron-based scheduling, cutting unnecessary AWS Lambda invocations by 95% while improving execution efficiency.',
-        technologies: ['Cron Scheduling', 'AWS Lambda'],
-      },
-      {
-        id: 'messaging',
-        title: 'SQS & SNS Bus',
-        layer: 'Async Messaging',
-        x: 266,
-        y: 96,
-        width: 196,
-        height: 84,
-        tone: 'neutral',
-        detail:
-          'Asynchronous messaging layer decoupling upstream triggers and downstream calculation workers across event-driven workflows.',
-        technologies: ['AWS SQS', 'AWS SNS'],
-      },
-      {
-        id: 'engine',
-        title: 'Tax Calculation APIs',
+        id: 'tax',
+        title: 'Tax Calculation',
         layer: '120+ Countries',
-        x: 526,
-        y: 52,
-        width: 202,
-        height: 92,
+        x: 24,
+        y: 50,
+        width: 154,
+        height: 98,
         tone: 'primary',
         detail:
-          'Backend APIs and reusable integration wrappers executing global tax workflows across 120+ countries with decoupled external service dependencies.',
-        technologies: ['AWS Lambda', 'Microservices', 'Wrappers'],
+          'Event-driven global tax calculation engine serving 120+ countries, feeding calculated tax outputs into the downstream reporting workflow.',
+        technologies: ['AWS Lambda', 'Microservices', 'SQS & SNS'],
+      },
+      {
+        id: 'reporting',
+        title: 'Reporting Service',
+        layer: 'Service Layer',
+        x: 208,
+        y: 50,
+        width: 158,
+        height: 98,
+        tone: 'neutral',
+        detail:
+          'Backend reporting service ingesting tax calculation outputs and querying SQL stored procedures to prepare report datasets and drive scheduling workflows.',
+        technologies: ['Backend APIs', 'SQL', 'Wrappers'],
+      },
+      {
+        id: 'schedule',
+        title: 'Design & Schedule\nReport',
+        layer: 'Report Workflow',
+        x: 396,
+        y: 50,
+        width: 164,
+        height: 98,
+        tone: 'neutral',
+        detail:
+          'Configuration and scheduling workflow allowing report layouts and delivery cadences to be defined before triggering automated generation.',
+        technologies: ['Report Design', 'Scheduling'],
+      },
+      {
+        id: 'cron',
+        title: 'Cron Job',
+        layer: 'Report Generation',
+        x: 590,
+        y: 50,
+        width: 146,
+        height: 98,
+        tone: 'secondary',
+        detail:
+          'Scheduled cron job replacing minute-based polling to generate reports on demand/schedule while reducing unnecessary AWS Lambda invocations by 95%.',
+        technologies: ['Cron Triggers', 'AWS Lambda'],
       },
       {
         id: 'sql',
-        title: 'SQL & Stored Procedures',
+        title: 'SQL Database',
         layer: 'Data Layer',
-        x: 526,
-        y: 184,
-        width: 202,
-        height: 86,
+        x: 365,
+        y: 212,
+        width: 220,
+        height: 82,
         tone: 'secondary',
         detail:
-          'Tuned relational SQL queries and stored procedures engineered to reduce database query execution time for regional calculation workloads.',
+          'Tuned relational SQL queries and stored procedures supplying data directly to both the Reporting Service and the report-generation Cron Job.',
         technologies: ['SQL', 'Query Optimization', 'Stored Procedures'],
-      },
-      {
-        id: 'sec',
-        title: 'CI/CD Security Gates',
-        layer: 'Quality Assurance',
-        x: 266,
-        y: 224,
-        width: 196,
-        height: 70,
-        tone: 'neutral',
-        detail:
-          'Secure coding standards enforced continuously via SonarQube, SAST, and DAST pipeline integrations prior to production rollout.',
-        technologies: ['SonarQube', 'SAST / DAST', 'CI/CD'],
       },
     ],
     edges: [
-      { from: 'cron', to: 'messaging', label: 'Batch Events' },
-      { from: 'messaging', to: 'engine', label: 'Async Dispatch' },
-      { from: 'engine', to: 'sql', label: 'Tuned Queries' },
-      { from: 'sec', to: 'engine', label: 'Pipeline Gate' },
+      { from: 'tax', to: 'reporting' },
+      { from: 'reporting', to: 'schedule' },
+      { from: 'schedule', to: 'cron' },
+      { from: 'sql', to: 'reporting', route: 'elbow-up', label: 'SQL' },
+      { from: 'sql', to: 'cron', route: 'elbow-up', label: 'SQL' },
     ],
   },
 ];
