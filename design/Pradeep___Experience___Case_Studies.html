@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pradeep — Experience &amp; Case Studies</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="52b5137e5fdf19e5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#882C0E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A84324',
+        'light-on-primary-container': '#FFD7CD',
+        'light-secondary': '#286860',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#AFEFE4',
+        'light-on-secondary-container': '#2F6E66',
+        'light-tertiary': '#00526A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006C8A',
+        'light-on-tertiary-container': '#B7E8FF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F6',
+        'light-on-background': '#1C1C1A',
+        'light-surface': '#FCF9F6',
+        'light-surface-dim': '#DCDAD7',
+        'light-surface-bright': '#FCF9F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F0',
+        'light-surface-container': '#F0EDEA',
+        'light-surface-container-high': '#EAE8E5',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1C1A',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8A726B',
+        'light-outline-variant': '#DDC0B8',
+        'light-inverse-surface': '#31302F',
+        'light-inverse-on-surface': '#F3F0ED',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5F1600',
+        'dark-primary-container': '#A84324',
+        'dark-on-primary-container': '#FFD7CD',
+        'dark-secondary': '#93D2C8',
+        'dark-on-secondary': '#003732',
+        'dark-secondary-container': '#08524B',
+        'dark-on-secondary-container': '#85C4BA',
+        'dark-tertiary': '#83D1F2',
+        'dark-on-tertiary': '#003546',
+        'dark-tertiary-container': '#006C8A',
+        'dark-on-tertiary-container': '#B7E8FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131312',
+        'dark-on-background': '#E5E2DF',
+        'dark-surface': '#131312',
+        'dark-surface-dim': '#131312',
+        'dark-surface-bright': '#393937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1C1A',
+        'dark-surface-container': '#20201E',
+        'dark-surface-container-high': '#2A2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#E5E2DF',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DDC0B8',
+        'dark-outline': '#A58B84',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#E5E2DF',
+        'dark-inverse-on-surface': '#31302F',
+        'dark-inverse-primary': '#A23E20',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Commissioner"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased selection:bg-light-surface-variant selection:text-light-on-surface">
+  <div class="min-h-screen w-full bg-light-surface">
+    <!-- Top Architectural Masthead & Navigation -->
+    <header data-component-id="header-nav-default" data-component-type="header-nav" data-component-variant="default" class="border-b border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1200px] mx-auto px-gutter-md sm:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-2 h-2 rounded-full bg-light-secondary inline-block" aria-hidden="true"></span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant uppercase tracking-wider" data-design-text-token="mono-sm">
+            Pradeep · Bengaluru, India
+          </span>
+        </div>
+        <nav aria-label="Primary pages" class="flex flex-wrap items-center gap-gutter-xs">
+          <a href="../pradeep-resume/PradeepResume.html" class="inline-flex items-center px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Overview</span>
+          </a>
+          <a href="ExperienceDeepDive.html" aria-current="page" class="inline-flex items-center px-gutter-md py-gutter-xs bg-light-secondary text-light-on-secondary rounded-sm border border-light-secondary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Experience</span>
+          </a>
+          <a href="../skills-architecture/SkillsArchitecture.html" class="inline-flex items-center px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Stack &amp; Architecture</span>
+          </a>
+          <a href="../contact-connect/ContactConnect.html" class="inline-flex items-center px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Contact</span>
+          </a>
+        </nav>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">work</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">LinkedIn</span>
+          </a>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded border border-light-outline-variant hover:border-light-primary hover:text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">code</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">GitHub</span>
+          </a>
+          <a href="mailto:pradeepachar12@gmail.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary rounded border border-light-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">mail</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Email Pradeep</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-[1200px] mx-auto px-gutter-md sm:px-page-margin py-gutter-xl lg:py-section flex flex-col gap-section">
+      <!-- Page Title & Interactive Role Switcher -->
+      <section class="flex flex-col gap-gutter-lg border-b border-light-outline-variant pb-gutter-xl">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm text-light-primary uppercase tracking-wider" data-design-text-token="mono-sm">
+              02 / Career &amp; Systems Deep-Dive
+            </span>
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface" data-design-text-token="display-lg">
+              Experience &amp; Case Studies
+            </h1>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Select role to inspect">
+            <button type="button" role="tab" aria-selected="true" data-role-tab="all" class="role-tab-btn px-gutter-md py-gutter-xs bg-light-secondary text-light-on-secondary rounded-sm border border-light-secondary transition-colors duration-state-change ease-state-change">
+              <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">All Roles (2)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-role-tab="accenture" class="role-tab-btn px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Accenture · 2024–Present</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-role-tab="ltimindtree" class="role-tab-btn px-gutter-md py-gutter-xs bg-light-surface-container-lowest text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">LTIMindtree · 2021–2024</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Case Study 1: Accenture -->
+      <article data-role-panel="accenture" class="role-panel bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="flex flex-wrap items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-on-primary bg-light-primary px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="mono-sm">Current Role</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Aug 2024 – Present</span>
+            </div>
+            <h2 class="font-display text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Accenture — Senior Software Engineer
+            </h2>
+            <p class="font-headline text-headline-md text-light-secondary" data-design-text-token="headline-md">
+              Xfinity (Comcast Buyflow Platform)
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">.NET 8</span>
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">AWS Fargate</span>
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">Polly</span>
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">Azure AD / SAT</span>
+          </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md">
+            <h3 class="font-mono text-mono-sm text-light-primary uppercase tracking-wider" data-design-text-token="mono-sm">System Scope</h3>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="border-b border-light-outline-variant pb-gutter-sm">
+                <span class="font-display text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">6+ Systems</span>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Enterprise backend integrations unified through a .NET 8 middleware hub</p>
+              </div>
+              <div>
+                <span class="font-title text-title-md text-light-secondary" data-design-text-token="title-md">Resilience &amp; Security</span>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Polly retries, circuit breakers, timeouts, caching, and multi-provider auth (CIMA, SAT, Azure AD)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h3 class="font-mono text-mono-sm text-light-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Key Engineering Contributions</h3>
+              <button type="button" data-toggle-details="accenture-extra" aria-expanded="true" class="toggle-details-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-light-surface-container-low text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">unfold_less</span>
+                <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Collapse Details</span>
+              </button>
+            </div>
+            <ul id="accenture-extra" class="flex flex-col gap-gutter-sm list-none">
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Designed and developed a .NET 8 middleware platform serving as the central integration hub for the Comcast Buyflow ecosystem, connecting 6+ backend enterprise systems.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Deployed containerized microservices on AWS Fargate, managing environment-specific configurations and secrets through AWS AppConfig and Secrets Manager.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Implemented resilience patterns using Polly, including retries, circuit breakers, timeouts, and caching to improve service reliability across distributed workflows.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Developed secure RESTful APIs with multi-provider authentication strategies (CIMA, SAT, Azure AD) and centralized error-handling middleware.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Used NUnit and Moq for unit testing, dependency mocking, and validation of backend business logic.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Monitored application logs and performance using AWS CloudWatch and ELK Stack to troubleshoot application and production issues.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Case Study 2: LTIMindtree -->
+      <article data-role-panel="ltimindtree" class="role-panel bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="flex flex-wrap items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-secondary bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs rounded-sm" data-design-text-token="mono-sm">3 Years</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Aug 2021 – Aug 2024</span>
+            </div>
+            <h2 class="font-display text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              LTIMindtree — Software Engineer
+            </h2>
+            <p class="font-headline text-headline-md text-light-secondary" data-design-text-token="headline-md">
+              GA Incentives Platform
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-gutter-xs">
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">AWS Lambda</span>
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">SQS &amp; SNS</span>
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">SQL Optimization</span>
+            <span class="px-gutter-sm py-gutter-xs bg-light-surface-container-low border border-light-outline-variant rounded-sm font-mono text-mono-sm" data-design-text-token="mono-sm">SonarQube / SAST</span>
+          </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md">
+            <h3 class="font-mono text-mono-sm text-light-primary uppercase tracking-wider" data-design-text-token="mono-sm">Measured Impact</h3>
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="border-b border-light-outline-variant pb-gutter-sm">
+                <span class="font-display text-headline-lg text-light-secondary tabular-nums" data-design-text-token="headline-lg">95%</span>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Reduction in unnecessary AWS Lambda invocations via cron scheduling</p>
+              </div>
+              <div>
+                <span class="font-display text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">120+</span>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Countries served by the event-driven global tax calculation engine</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <h3 class="font-mono text-mono-sm text-light-secondary uppercase tracking-wider" data-design-text-token="mono-sm">Key Engineering Contributions</h3>
+              <button type="button" data-toggle-details="lti-extra" aria-expanded="true" class="toggle-details-btn inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs bg-light-surface-container-low text-light-on-surface rounded-sm border border-light-outline-variant hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">unfold_less</span>
+                <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Collapse Details</span>
+              </button>
+            </div>
+            <ul id="lti-extra" class="flex flex-col gap-gutter-sm list-none">
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Developed backend APIs for a global tax calculation engine serving 120+ countries through an event-driven AWS microservices architecture.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Re-engineered AWS Lambda orchestration and scheduling services by replacing minute-based polling with scheduled cron triggers, reducing unnecessary Lambda invocations by 95% and improving execution efficiency.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Integrated AWS SQS and SNS to support asynchronous messaging and event-driven communication.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Optimized SQL queries and developed stored procedures to reduce database query execution time.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Established secure coding practices through SonarQube, SAST, and DAST pipeline integrations.</p>
+              </li>
+              <li class="flex items-baseline gap-gutter-sm">
+                <span class="text-light-primary font-mono text-mono-sm shrink-0" aria-hidden="true">→</span>
+                <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">Developed reusable integration wrappers to simplify external service communication and decouple dependencies.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- Subtle Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-[1200px] mx-auto px-gutter-md sm:px-page-margin py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Pradeep · Senior Backend Software Engineer (.NET &amp; AWS)
+        </p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="mailto:pradeepachar12@gmail.com" class="font-mono text-mono-sm text-light-primary hover:underline" data-design-text-token="mono-sm">
+            pradeepachar12@gmail.com
+          </a>
+          <span class="text-light-outline-variant" aria-hidden="true">|</span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">
+            +91 9535646568
+          </span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const tabBtns = document.querySelectorAll('.role-tab-btn');
+      const panels = document.querySelectorAll('.role-panel');
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = btn.getAttribute('data-role-tab');
+          tabBtns.forEach(function (b) {
+            const active = b === btn;
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+            if (active) {
+              b.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+              b.classList.add('bg-light-secondary', 'text-light-on-secondary', 'border-light-secondary');
+            } else {
+              b.classList.remove('bg-light-secondary', 'text-light-on-secondary', 'border-light-secondary');
+              b.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border-light-outline-variant');
+            }
+          });
+          panels.forEach(function (panel) {
+            const id = panel.getAttribute('data-role-panel');
+            if (target === 'all' || id === target) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      const toggleBtns = document.querySelectorAll('.toggle-details-btn');
+      toggleBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetId = btn.getAttribute('data-toggle-details');
+          const list = document.getElementById(targetId);
+          if (!list) return;
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', isExpanded ? 'false' : 'true');
+          if (isExpanded) {
+            list.setAttribute('hidden', '');
+            btn.querySelector('.material-symbols-outlined').textContent = 'unfold_more';
+            btn.querySelector('span:last-child').textContent = 'Expand Details';
+          } else {
+            list.removeAttribute('hidden');
+            btn.querySelector('.material-symbols-outlined').textContent = 'unfold_less';
+            btn.querySelector('span:last-child').textContent = 'Collapse Details';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
